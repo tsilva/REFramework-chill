@@ -95,6 +95,7 @@ What changed:
 - The GitHub Actions workflow was renamed from a generic dev release to `RE7 TDB49 Dev Release`.
 - Checkout was updated to `actions/checkout@v4` with full history and tags so upstream-prefixed package versioning can resolve the source-release tag in CI.
 - The artifact upload action was updated from deprecated `actions/upload-artifact@v2.3.1` to `actions/upload-artifact@v4`.
+- Checkout and artifact upload pin the reviewed commits behind their v4 tags.
 - The workflow no longer builds a matrix of RE2, RE3, RE7, RE8, DMC5, and MHRISE. It builds only the `RE7` target.
 - The workflow now configures with `-DCMKR_SKIP_GENERATION=ON`, builds `RE7`, runs `dev/package-re7-tdb49.ps1`, and uploads `build/release/RE7_TDB49.zip`.
 - The old generic artifact compression/release steps were removed.
