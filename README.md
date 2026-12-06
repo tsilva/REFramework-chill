@@ -1,3 +1,10 @@
+<!-- archive-repo:deprecation-notice:start -->
+> [!WARNING]
+> **Deprecated**
+>
+> Better VR mods are now available for Resident Evil 7. I plan to fork one of them and port the improvements from REFramework-chill.
+<!-- archive-repo:deprecation-notice:end -->
+
 <p align="center">
   <!-- repo-tagline:start -->
   <strong>🥽 Play Resident Evil 7 VR with experimental comfort improvements 🎮</strong>
